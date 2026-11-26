@@ -191,5 +191,4 @@ All news headlines, journalistic reporting, author bylines, and images featured 
 
 ---
 
-## 👨‍💻 Author
-Developed as a showcase portfolio application for digital media engineering and frontend development internships.
+
